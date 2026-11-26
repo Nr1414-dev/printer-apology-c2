@@ -1,0 +1,1 @@
+NO-GO — Audit Gate v2 belum dijalankan; decision ini akan dibalik ke GO oleh submitter setelah kit check 0 failed + gate READY.
